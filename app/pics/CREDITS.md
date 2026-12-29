@@ -1,0 +1,73 @@
+# Animal photos
+From iNaturalist and Wikimedia Commons, CC0 / CC BY / CC BY-SA.
+- koshka_eat.0: Jay KapLon (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Cat_eating_wet_plant-based_cat_food.jpg
+- koshka_jump.0: Christopher Michel (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg
+- koshka_sleep.0: Umberto Salvagnin (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg
+- koshka_sleep.2: Jules Verne Times Two (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Cat_sleeping_on_a_bench,_Prazeres_Cemetery,_Lisbon,_Portugal_julesvernex2.jpg
+- koza_climb.0: Odd Roar Aalborg (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Goat_kid_on_pasture_in_a_rock_wall_at_Herdla_Fortress,_Ask%C3%B8y,_Norway.jpg
+- medved_sleep.0: MaksimPinigin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Sleeping_polar_bears_in_Novosibirsk_zoo.jpg
+- medved_sleep.2: MJ Boswell from Annapolis, Md, USA (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Bear_Sleeping_(11842384304).jpg
+- sobaka_run.0: JurgenNL (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Running_dog_at_the_beach.jpg
+- sobaka_run.2: Justinrudd Justin Rudd! (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:A_bulldog_at_Rosie%27s_Dog_Beach.jpg
+- sobaka_sleep.0: Basile Morin (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:White_dog_sleeping_on_the_floor_with_puppies_after_nursing_in_Don_Det_Laos.jpg
+- belka.9: (c) Paolo Zucca, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/7251303
+- lev.2: (c) David Knox, some rights reserved (CC BY-SA) (cc-by-sa) https://www.inaturalist.org/observations/173202924
+- lev.4: no rights reserved (cc0) https://www.inaturalist.org/observations/95286309
+- lev.6: (c) Mila C., some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/92172776
+- lev.9: (c) Lukas Zangl, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/304835456
+- lisa.16: (c) Rev. Lee A. Payne, Jr., some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/268381799
+- lisa.17: no rights reserved (cc0) https://www.inaturalist.org/observations/327531235
+- loshad.0: (c) Meghan Cassidy, some rights reserved (CC BY-SA) (cc-by-sa) https://www.inaturalist.org/observations/29591883
+- loshad.1: (c) Quinn, some rights reserved (CC BY-SA) (cc-by-sa) https://www.inaturalist.org/observations/187716895
+- loshad.5: (c) Valentín Alfano, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/224912026
+- medved.11: (c) Валерия Ковалева, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/233025196
+- obezyana.15: (c) Daniel Carr, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/338985328
+- obezyana.2: (c) Michael Berardozzi, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/142592127
+- obezyana.8: (c) Luke, some rights reserved (CC BY-SA) (cc-by-sa) https://www.inaturalist.org/observations/233051133
+- oryol.3: (c) Justin Flint, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/335312498
+- oryol.4: no rights reserved (cc0) https://www.inaturalist.org/observations/242913275
+- pingvin.1: no rights reserved (cc0) https://www.inaturalist.org/observations/420957399
+- pingvin.13: no rights reserved (cc0) https://www.inaturalist.org/observations/161224845
+- pingvin.14: (c) yongestation, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/331042688
+- popugay.10: (c) Donald Davesne, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/314653220
+- popugay.7: (c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA) (cc-by-sa) https://www.inaturalist.org/observations/255613998
+- slon.1: (c) dhfischer, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/58665742
+- slon.11: (c) Lucy Keith-Diagne, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/66467822
+- slon.9: (c) Wynand Uys, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/14133261
+- sova.0: (c) Andrew Bazdyrev, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/41933118
+- sova.13: (c) Chris Kirby-Lambert, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/332190606
+- tigr.1: (c) Morten Ross, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/68706928
+- tigr.15: no rights reserved (cc0) https://www.inaturalist.org/observations/368498398
+- tigr.17: (c) timboucher, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/152704933
+- tigr.2: (c) Morten Ross, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/130812220
+- tigr.8: (c) Daniel Z, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/342934458
+- volk.0: (c) Henrique Pacheco, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/193157871
+- volk.3: (c) Andrew Simon, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/98095443
+- volk.6: (c) James Telford, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/168328453
+- pig.0: iNaturalist, CC licence (author not recorded yet)
+- babochka.0: (c) Dimitǎr Boevski, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/203242996
+- babochka.1: (c) Cheongweei Gan, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/313591112
+- belka.3: (c) Evgenij Samarin, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/122925658
+- cherepakha.1: (c) Céline, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/16744147
+- delfin.2: (c) Dean Hester, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/32444678
+- korova.0: (c) Paulius Rupšas, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/18981595
+- koshka.4: (c) Josiah Londerée, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/158077054
+- krolik.2: (c) Yves Bas, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/126483868
+- krolik.3: no rights reserved (cc0) https://www.inaturalist.org/observations/191733683
+- kuritsa.1: (c) Sebastian Doak, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/57984002
+- kuritsa.5: (c) zebedeugalinha, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/368442431
+- lyagushka.2: no rights reserved (cc0) https://www.inaturalist.org/observations/150147413
+- medved.0: (c) Annika Lindqvist, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/7383584
+- mysh.4: (c) Kai Löhr, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/106460169
+- olen.1: (c) Sam Eberhard, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/127428959
+- olen.5: (c) Andrew Melton, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/64532082
+- oryol.5: (c) Brooke J., some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/345421527
+- ovtsa.0: (c) Christopher Stephens, some rights reserved (CC BY-SA) (cc-by-sa) https://www.inaturalist.org/observations/346767255
+- popugay.2: (c) Cricket Raspet, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/223409469
+- ptitsa.2: (c) Nigel Voaden, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/8640718
+- ryba.5: no rights reserved (cc0) https://www.inaturalist.org/observations/68675048
+- utka.1: (c) Michel Langeveld, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/71710579
+- yozh.4: (c) Justin Cormack, some rights reserved (CC BY) (cc-by) https://www.inaturalist.org/observations/121297251
+- zmeya.1: (c) Alexander A. Fomichev, some rights reserved (CC BY) (cc-by) http://www.inaturalist.org/observations/2447525
+
+Other pictures: Microsoft Fluent Emoji (MIT).
